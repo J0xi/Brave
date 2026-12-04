@@ -1,1 +1,21 @@
+Extensions                      ID
+----------------------------------------------------------------
 
+BlockNSFW                       fiecjgpoilkhmoieaboolkfmgbnhlhop
+Dark Reader                     eimadpbcbfnmbkopoojfekhnkhdbieeh
+DeepL                           cofdbpoegempjloogbagkncekinflcnj
+Freedom                         abdkjmofmjelgafcdffaimhgdgpagmop
+Multi-Currency Converter        pdijoelkgapghgagoihlmebcpobiblgl
+Obsidian Web Clipper            cnjifjpddelmedmihgijeibhnjfabmlf
+PrintFriendly                   ohlencieiipommannpdfcmfdpjjmeolj
+Proton Pass                     ghmbeldphafepmbegfdlkpapadhbakde
+ProWritingAid                   npnbdojkgkbcdfdjlfdmplppdphlhhcf
+ShareX                          nlkoigbdolhchiicbonbihbphgamnaoc
+Sieve                           ipdgekalafnmgejbgapendbhdidjgdeg
+SimpleLogin                     dphilobhebphkdjbpfohgikllaljmgbn
+Tab Limiter                     pamfcelojciljdlekligejlgplpkednd
+uBlock Origin                   jcokkipkhhgiakinbnnplhkdbjbgcgpe
+YTBlock                         nedcanggplmbbgmlpcjiafgjcpdimpea
+Zotero Connector                ekhagklcjbdpajgpjgmbionohlpdbjgc                     
+
+Total: 17
